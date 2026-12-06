@@ -5,14 +5,3 @@ This SHITTY skidded AI made discord bot was taken down by ME and A friend, will 
 **https://upset.bot**
 
 some of us actually puts effort into building quality bots instead of pushing out another skidded AI buttfuck mess and calling it a finished product.
-
-(Disclaimer: This is satire btw. Feel free to absolutely violate this moron all you want.)
-
-I'm Upset, that's the gang, bitch, you know that shit
-He tryna claim, but he a lame (@hesls), we don't know that nigga (@hesls)
-Just got a brand-new watch and chain and it ain't cost me shit
-Pop out, glizzies to his brain (@hesls), bitch, we pokin' shit
-Fifty shots, he tried to run (@hesls), but he couldn't duck the switch (@hesls)
-He steady trippin' (@hesls), fallin' over on some clumsy shit (@hesls)
-I would've ran inside his home if my gun ain't click
-I dumped the Drac' in front my home, my mama saw the shit (Bloodhound Lil Jeff song; Should of Saw It)
