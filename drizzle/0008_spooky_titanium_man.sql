@@ -1,0 +1,1 @@
+ALTER TABLE "ticket_panels" ADD COLUMN "links" jsonb DEFAULT '[]'::jsonb NOT NULL;

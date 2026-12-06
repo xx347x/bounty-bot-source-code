@@ -1,0 +1,37 @@
+name: Deploy to HidenCloud
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: # also a "Run workflow" button on the Actions tab
+
+# One deploy at a time; a newer push waits for the one in progress.
+concurrency:
+  group: deploy-hidencloud
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      PANEL_URL: ${{ secrets.HIDENCLOUD_PANEL_URL }}
+      API_KEY: ${{ secrets.HIDENCLOUD_API_KEY }}
+      SERVER_ID: ${{ secrets.HIDENCLOUD_SERVER_ID }}
+    steps:
+      - name: Check the HidenCloud secrets are set
+        id: check
+        run: |
+          if [ -z "$PANEL_URL" ] || [ -z "$API_KEY" ] || [ -z "$SERVER_ID" ]; then
+            echo "::warning::HidenCloud secrets are not set yet, so nothing was deployed. Add HIDENCLOUD_PANEL_URL, HIDENCLOUD_API_KEY and HIDENCLOUD_SERVER_ID under Settings > Secrets and variables > Actions."
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.check.outputs.ready == 'true'
+
+      - name: Send to HidenCloud and restart
+        if: steps.check.outputs.ready == 'true'
+        run: bash .github/deploy-hidencloud.sh

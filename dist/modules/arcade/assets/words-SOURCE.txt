@@ -1,0 +1,2 @@
+ENABLE word list (enable1), public domain.
+Filtered to words of 2 to 15 letters.

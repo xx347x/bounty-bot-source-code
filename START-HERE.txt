@@ -1,0 +1,6 @@
+1. Unzip this folder.
+2. Open the file named ".env" (hidden on some systems) and fill in DISCORD_TOKEN, DATABASE_URL, REDIS_URL.
+3. In this folder run:   npm install
+4. Then run:             npm start
+On a host panel (PebbleHost etc.): upload the folder, put the same values in .env, run "npm install", then start.
+Keep .env private. Never share it or put it on GitHub.

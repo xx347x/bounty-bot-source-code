@@ -1,0 +1,648 @@
+{
+  "version": "gry1",
+  "color": "#F2F3F5",
+  "versions": {
+    "_note": "Per-icon versions: an icon listed here uploads as <its version>_<name> instead of <version>_<name>, so redrawing a few icons re-uploads only those. vm_* are the VoiceMaster buttons, in bounty's rose like prem_* since 2026-11-26 (white with a light blue centre before). prem_* are bounty's rose (2026-11-26), matching the website and the \"Premium\" in the banner.",
+    "vm_claim": "vmr1",
+    "vm_decrease": "vmr1",
+    "vm_delete": "vmr1",
+    "vm_ghost": "vmr1",
+    "vm_increase": "vmr1",
+    "vm_info": "vmr1",
+    "vm_limit": "vmr1",
+    "vm_lock": "vmr1",
+    "vm_permit": "vmr1",
+    "vm_reject": "vmr1",
+    "vm_rename": "vmr1",
+    "vm_reveal": "vmr1",
+    "vm_transfer": "vmr1",
+    "vm_unlock": "vmr1",
+    "prem_bolt": "rse1",
+    "prem_card": "rse1",
+    "prem_check": "rse1",
+    "prem_crown": "rse1",
+    "prem_diamond": "rse1",
+    "prem_gift": "rse1",
+    "prem_lock": "rse1",
+    "prem_star": "rse1",
+    "prem_target": "rse1"
+  },
+  "icons": {
+    "lock": {
+      "src": "solid/lock",
+      "color": "#F2F3F5"
+    },
+    "unlock": {
+      "src": "solid/lock-open",
+      "color": "#F2F3F5"
+    },
+    "ghost": {
+      "src": "solid/ghost",
+      "color": "#F2F3F5"
+    },
+    "reveal": {
+      "src": "solar/eye-bold",
+      "color": "#F2F3F5"
+    },
+    "claim": {
+      "src": "solid/microphone",
+      "color": "#F2F3F5"
+    },
+    "rename": {
+      "src": "solar/pen-bold",
+      "color": "#F2F3F5"
+    },
+    "limit": {
+      "src": "solar/users-group-rounded-bold",
+      "color": "#F2F3F5"
+    },
+    "permit": {
+      "src": "solar/user-plus-bold",
+      "color": "#F2F3F5"
+    },
+    "reject": {
+      "src": "solar/user-minus-bold",
+      "color": "#F2F3F5"
+    },
+    "transfer": {
+      "src": "solar/transfer-horizontal-bold",
+      "color": "#F2F3F5"
+    },
+    "info": {
+      "src": "solar/info-circle-bold",
+      "color": "#F2F3F5"
+    },
+    "info2": {
+      "src": "solar/info-circle-bold",
+      "color": "#F2F3F5"
+    },
+    "ticket": {
+      "src": "solid/ticket",
+      "color": "#F2F3F5"
+    },
+    "ticket2": {
+      "src": "solid/ticket",
+      "color": "#F2F3F5"
+    },
+    "close": {
+      "src": "solar/close-circle-bold",
+      "color": "#F2F3F5"
+    },
+    "claim_ticket": {
+      "src": "solar/check-circle-bold",
+      "color": "#F2F3F5"
+    },
+    "transcript": {
+      "src": "solar/file-text-bold",
+      "color": "#F2F3F5"
+    },
+    "play": {
+      "src": "solar/play-bold",
+      "color": "#F2F3F5"
+    },
+    "pause": {
+      "src": "solar/pause-bold",
+      "color": "#F2F3F5"
+    },
+    "skip": {
+      "src": "solar/skip-next-bold",
+      "color": "#F2F3F5"
+    },
+    "previous": {
+      "src": "solar/skip-previous-bold",
+      "color": "#F2F3F5"
+    },
+    "stop": {
+      "src": "solar/stop-bold",
+      "color": "#F2F3F5"
+    },
+    "shuffle": {
+      "src": "solar/shuffle-bold",
+      "color": "#F2F3F5"
+    },
+    "loop": {
+      "src": "solar/repeat-bold",
+      "color": "#F2F3F5"
+    },
+    "queue": {
+      "src": "solar/list-bold",
+      "color": "#F2F3F5"
+    },
+    "next": {
+      "src": "solar/alt-arrow-right-bold",
+      "color": "#F2F3F5"
+    },
+    "back": {
+      "src": "solar/alt-arrow-left-bold",
+      "color": "#F2F3F5"
+    },
+    "verify": {
+      "src": "solid/shield-halved",
+      "color": "#F2F3F5"
+    },
+    "shield2": {
+      "src": "solid/shield-halved",
+      "color": "#F2F3F5"
+    },
+    "hammer": {
+      "src": "solid/gavel",
+      "color": "#F2F3F5"
+    },
+    "siren": {
+      "src": "solar/siren-bold",
+      "color": "#F2F3F5"
+    },
+    "honeypot": {
+      "src": "solar/bottle-bold",
+      "color": "#F2F3F5"
+    },
+    "gift": {
+      "src": "solid/gift",
+      "color": "#F2F3F5"
+    },
+    "trophy": {
+      "src": "solid/trophy",
+      "color": "#F2F3F5"
+    },
+    "confetti": {
+      "src": "solar/confetti-bold",
+      "color": "#F2F3F5"
+    },
+    "star2": {
+      "src": "solid/star",
+      "color": "#F2F3F5"
+    },
+    "crown": {
+      "src": "solid/crown",
+      "color": "#F2F3F5"
+    },
+    "rank1": {
+      "src": "solid/crown",
+      "color": "#F2F3F5"
+    },
+    "rank2": {
+      "src": "solid/medal",
+      "color": "#F2F3F5"
+    },
+    "rank3": {
+      "src": "solid/medal",
+      "color": "#F2F3F5"
+    },
+    "inbox": {
+      "src": "solar/inbox-bold",
+      "color": "#F2F3F5"
+    },
+    "chevron": {
+      "src": "solar/alt-arrow-right-bold",
+      "color": "#F2F3F5"
+    },
+    "dropdown": {
+      "src": "solar/alt-arrow-down-bold",
+      "color": "#F2F3F5"
+    },
+    "expand": {
+      "src": "solar/alt-arrow-up-bold",
+      "color": "#F2F3F5"
+    },
+    "arrow": {
+      "src": "solar/arrow-right-bold",
+      "color": "#F2F3F5"
+    },
+    "dots": {
+      "src": "solar/menu-dots-bold",
+      "color": "#F2F3F5"
+    },
+    "level": {
+      "src": "solid/chart-simple",
+      "color": "#F2F3F5"
+    },
+    "chart": {
+      "src": "solid/chart-line",
+      "color": "#F2F3F5"
+    },
+    "poll": {
+      "src": "solid/square-poll-vertical",
+      "color": "#F2F3F5"
+    },
+    "members": {
+      "src": "solar/users-group-rounded-bold",
+      "color": "#F2F3F5"
+    },
+    "user": {
+      "src": "solar/user-bold",
+      "color": "#F2F3F5"
+    },
+    "id": {
+      "src": "solar/user-id-bold",
+      "color": "#F2F3F5"
+    },
+    "invite": {
+      "src": "solar/letter-bold",
+      "color": "#F2F3F5"
+    },
+    "counting": {
+      "src": "solar/hashtag-bold",
+      "color": "#F2F3F5"
+    },
+    "coin": {
+      "src": "solid/coins",
+      "color": "#F2F3F5"
+    },
+    "bank": {
+      "src": "solid/building-columns",
+      "color": "#F2F3F5"
+    },
+    "cash": {
+      "src": "solid/sack-dollar",
+      "color": "#F2F3F5"
+    },
+    "gem": {
+      "src": "solid/gem",
+      "color": "#F2F3F5"
+    },
+    "music2": {
+      "src": "solid/music",
+      "color": "#F2F3F5"
+    },
+    "headphones": {
+      "src": "solid/headphones",
+      "color": "#F2F3F5"
+    },
+    "volume": {
+      "src": "solar/volume-loud-bold",
+      "color": "#F2F3F5"
+    },
+    "image": {
+      "src": "solar/gallery-bold",
+      "color": "#F2F3F5"
+    },
+    "camera": {
+      "src": "solid/camera",
+      "color": "#F2F3F5"
+    },
+    "wave": {
+      "src": "solar/tuning-2-bold",
+      "color": "#F2F3F5"
+    },
+    "live": {
+      "src": "solar/station-bold",
+      "color": "#F2F3F5"
+    },
+    "lyrics": {
+      "src": "solid/microphone-lines",
+      "color": "#F2F3F5"
+    },
+    "calendar": {
+      "src": "solar/calendar-bold",
+      "color": "#F2F3F5"
+    },
+    "clock": {
+      "src": "solar/clock-circle-bold",
+      "color": "#F2F3F5"
+    },
+    "hourglass": {
+      "src": "solid/hourglass-half",
+      "color": "#F2F3F5"
+    },
+    "stopwatch": {
+      "src": "solar/stopwatch-bold",
+      "color": "#F2F3F5"
+    },
+    "link2": {
+      "src": "solar/link-bold",
+      "color": "#F2F3F5"
+    },
+    "globe": {
+      "src": "solar/global-bold",
+      "color": "#F2F3F5"
+    },
+    "tag": {
+      "src": "solar/tag-bold",
+      "color": "#F2F3F5"
+    },
+    "eye": {
+      "src": "solar/eye-bold",
+      "color": "#F2F3F5"
+    },
+    "eyeslash": {
+      "src": "solar/eye-closed-bold",
+      "color": "#F2F3F5"
+    },
+    "search": {
+      "src": "solar/minimalistic-magnifer-bold",
+      "color": "#F2F3F5"
+    },
+    "settings": {
+      "src": "solar/settings-bold",
+      "color": "#F2F3F5"
+    },
+    "sparkle2": {
+      "src": "solid/wand-magic-sparkles",
+      "color": "#F2F3F5"
+    },
+    "qr": {
+      "src": "solar/qr-code-bold",
+      "color": "#F2F3F5"
+    },
+    "keyboard": {
+      "src": "solar/keyboard-bold",
+      "color": "#F2F3F5"
+    },
+    "calculator": {
+      "src": "solar/calculator-bold",
+      "color": "#F2F3F5"
+    },
+    "list": {
+      "src": "solar/list-bold",
+      "color": "#F2F3F5"
+    },
+    "book": {
+      "src": "solar/book-bold",
+      "color": "#F2F3F5"
+    },
+    "palette": {
+      "src": "solid/palette",
+      "color": "#F2F3F5"
+    },
+    "puzzle": {
+      "src": "solid/puzzle-piece",
+      "color": "#F2F3F5"
+    },
+    "robot": {
+      "src": "solid/robot",
+      "color": "#F2F3F5"
+    },
+    "bullhorn": {
+      "src": "solid/bullhorn",
+      "color": "#F2F3F5"
+    },
+    "key": {
+      "src": "solid/key",
+      "color": "#F2F3F5"
+    },
+    "twitter": {
+      "src": "brands/x-twitter",
+      "color": "#F2F3F5"
+    },
+    "check2": {
+      "src": "solar/check-circle-bold",
+      "color": "#F2F3F5"
+    },
+    "cross2": {
+      "src": "solar/close-circle-bold",
+      "color": "#F2F3F5"
+    },
+    "warn2": {
+      "src": "solar/danger-triangle-bold",
+      "color": "#F2F3F5"
+    },
+    "bolt": {
+      "src": "solid/bolt",
+      "color": "#F2F3F5"
+    },
+    "fire": {
+      "src": "solid/fire",
+      "color": "#F2F3F5"
+    },
+    "bell": {
+      "src": "solid/bell",
+      "color": "#F2F3F5"
+    },
+    "heart": {
+      "src": "solid/heart",
+      "color": "#F2F3F5"
+    },
+    "dot": {
+      "src": "solid/circle",
+      "color": "#F2F3F5"
+    },
+    "game": {
+      "src": "solid/gamepad",
+      "color": "#F2F3F5"
+    },
+    "dice": {
+      "src": "solid/dice",
+      "color": "#F2F3F5"
+    },
+    "ball8": {
+      "src": "solar/question-circle-bold",
+      "color": "#F2F3F5"
+    },
+    "fish": {
+      "src": "solid/fish",
+      "color": "#F2F3F5"
+    },
+    "rifle": {
+      "src": "solid/bullseye",
+      "color": "#F2F3F5"
+    },
+    "hunt": {
+      "src": "solid/crosshairs",
+      "color": "#F2F3F5"
+    },
+    "shovel": {
+      "src": "solid/trowel",
+      "color": "#F2F3F5"
+    },
+    "crate": {
+      "src": "solid/box-open",
+      "color": "#F2F3F5"
+    },
+    "coffee": {
+      "src": "solid/mug-hot",
+      "color": "#F2F3F5"
+    },
+    "egg": {
+      "src": "solid/egg",
+      "color": "#F2F3F5"
+    },
+    "skull": {
+      "src": "solid/skull",
+      "color": "#F2F3F5"
+    },
+    "bomb": {
+      "src": "solar/bomb-bold",
+      "color": "#F2F3F5"
+    },
+    "hello": {
+      "src": "solid/handshake",
+      "color": "#F2F3F5"
+    },
+    "clap": {
+      "src": "solid/hands-clapping",
+      "color": "#F2F3F5"
+    },
+    "up": {
+      "src": "solid/thumbs-up",
+      "color": "#F2F3F5"
+    },
+    "down": {
+      "src": "solid/thumbs-down",
+      "color": "#F2F3F5"
+    },
+    "opt_a": {
+      "src": "solid/a",
+      "color": "#F2F3F5"
+    },
+    "opt_b": {
+      "src": "solid/b",
+      "color": "#F2F3F5"
+    },
+    "cherry": {
+      "src": "solid/apple-whole",
+      "color": "#F2F3F5"
+    },
+    "lemon": {
+      "src": "solid/lemon",
+      "color": "#F2F3F5"
+    },
+    "seven": {
+      "src": "solid/7",
+      "color": "#F2F3F5"
+    },
+    "clover": {
+      "src": "solid/clover",
+      "color": "#F2F3F5"
+    },
+    "tile": {
+      "src": "solar/stop-bold",
+      "color": "#F2F3F5"
+    },
+    "chat": {
+      "src": "solid/comment",
+      "color": "#F2F3F5"
+    },
+    "thread": {
+      "src": "solid/comments",
+      "color": "#F2F3F5"
+    },
+    "radio": {
+      "src": "solid/circle-dot",
+      "color": "#F2F3F5"
+    },
+    "reset": {
+      "src": "solar/restart-bold",
+      "color": "#F2F3F5"
+    },
+    "save": {
+      "src": "solid/floppy-disk",
+      "color": "#F2F3F5"
+    },
+    "trash": {
+      "src": "solar/trash-bin-trash-bold",
+      "color": "#F2F3F5"
+    },
+    "plus": {
+      "src": "solar/add-circle-bold",
+      "color": "#F2F3F5"
+    },
+    "font": {
+      "src": "solid/font",
+      "color": "#F2F3F5"
+    },
+    "textsize": {
+      "src": "solid/text-height",
+      "color": "#F2F3F5"
+    },
+    "ruler": {
+      "src": "solid/ruler",
+      "color": "#F2F3F5"
+    },
+    "brush": {
+      "src": "solid/paintbrush",
+      "color": "#F2F3F5"
+    },
+    "pen": {
+      "src": "solid/pen",
+      "color": "#F2F3F5"
+    },
+    "smile": {
+      "src": "solid/face-smile",
+      "color": "#F2F3F5"
+    },
+    "shrug": {
+      "src": "solid/face-meh",
+      "color": "#F2F3F5"
+    },
+    "flip": {
+      "src": "solid/left-right",
+      "color": "#F2F3F5"
+    },
+    "contrast": {
+      "src": "solid/circle-half-stroke",
+      "color": "#F2F3F5"
+    },
+    "pixels": {
+      "src": "solid/table-cells",
+      "color": "#F2F3F5"
+    },
+    "water": {
+      "src": "solid/water",
+      "color": "#F2F3F5"
+    },
+    "incognito": {
+      "src": "solid/user-secret",
+      "color": "#F2F3F5"
+    },
+    "terminal": {
+      "src": "solid/terminal",
+      "color": "#F2F3F5"
+    },
+    "braces": {
+      "src": "solid/code",
+      "color": "#F2F3F5"
+    },
+    "grid": {
+      "src": "solid/table-cells-large",
+      "color": "#F2F3F5"
+    },
+    "bookopen": {
+      "src": "solid/book-open",
+      "color": "#F2F3F5"
+    },
+    "layers": {
+      "src": "solid/layer-group",
+      "color": "#F2F3F5"
+    },
+    "sun": {
+      "src": "solar/sun-bold",
+      "color": "#F2F3F5"
+    },
+    "cloud": {
+      "src": "solar/cloud-bold",
+      "color": "#F2F3F5"
+    },
+    "cloudsun": {
+      "src": "solar/cloud-sun-bold",
+      "color": "#F2F3F5"
+    },
+    "rain": {
+      "src": "solar/cloud-rain-bold",
+      "color": "#F2F3F5"
+    },
+    "storm": {
+      "src": "solar/cloud-storm-bold",
+      "color": "#F2F3F5"
+    },
+    "snow": {
+      "src": "solid/snowflake",
+      "color": "#F2F3F5"
+    },
+    "fog": {
+      "src": "solar/fog-bold",
+      "color": "#F2F3F5"
+    },
+    "wind": {
+      "src": "solar/wind-bold",
+      "color": "#F2F3F5"
+    },
+    "droplet": {
+      "src": "solid/droplet",
+      "color": "#F2F3F5"
+    },
+    "thermo": {
+      "src": "solar/temperature-bold",
+      "color": "#F2F3F5"
+    }
+  }
+}

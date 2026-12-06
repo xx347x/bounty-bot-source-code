@@ -1,0 +1,1 @@
+ALTER TABLE "guilds" ALTER COLUMN "embed_color" SET DEFAULT 'F27CB1';
